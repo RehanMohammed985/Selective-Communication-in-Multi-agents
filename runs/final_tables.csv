@@ -1,0 +1,29 @@
+SCALING
+method,N_agents,return_mean,comm_l2_mean
+none,3,-40.260,0.000
+none,5,-48.468,0.000
+none,7,-68.310,0.000
+fully_connected,3,-38.596,0.768
+fully_connected,5,-55.055,1.470
+fully_connected,7,-64.588,1.979
+fixed_sparse,3,-40.326,0.583
+fixed_sparse,5,-48.030,1.000
+fixed_sparse,7,-65.798,1.674
+"weighted (tau=1, le=0)",3,-43.319,0.488
+"weighted (tau=1, le=0)",5,-46.843,0.324
+"weighted (tau=1, le=0)",7,-69.108,0.294
+"weighted (tau=0.5, le=0.01)",3,-35.003,0.553
+"weighted (tau=0.5, le=0.01)",5,-47.217,0.711
+"weighted (tau=0.5, le=0.01)",7,-78.659,0.818
+
+GENERALIZATION
+method,train_N,test_N,return_mean,comm_l2_mean
+fully_connected,3,3,-30.173,0.576
+fully_connected,3,5,-51.795,1.713
+fully_connected,3,7,-62.594,3.042
+"weighted (tau=1, le=0)",3,3,-43.173,0.413
+"weighted (tau=1, le=0)",3,5,-41.942,0.268
+"weighted (tau=1, le=0)",3,7,-60.272,0.418
+"weighted (tau=0.5, le=0.01)",3,3,-43.143,2.797
+"weighted (tau=0.5, le=0.01)",3,5,-46.721,1.558
+"weighted (tau=0.5, le=0.01)",3,7,-65.802,2.826

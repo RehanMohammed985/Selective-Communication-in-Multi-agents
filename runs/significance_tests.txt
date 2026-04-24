@@ -1,0 +1,2 @@
+selective vs fully_connected: p=0.297203 (n.s.)
+selective vs weighted (tau=1): p=0.657142 (n.s.)

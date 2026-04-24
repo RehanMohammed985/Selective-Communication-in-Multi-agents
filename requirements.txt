@@ -1,0 +1,7 @@
+torch
+pettingzoo
+gymnasium
+numpy
+matplotlib
+pygame
+scipy
